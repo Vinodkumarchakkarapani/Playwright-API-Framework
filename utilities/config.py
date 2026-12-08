@@ -1,0 +1,4 @@
+
+BASE_URL = "https://dummyjson.com"
+USERNAME = "kminchelle"
+PASSWORD = "0lelplR"

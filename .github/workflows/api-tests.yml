@@ -1,0 +1,21 @@
+name: API Framework
+
+on:
+  push:
+
+jobs:
+  api-tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install
+
+        run: |
+          pip install -r requirements.txt
+
+      - name: Execute
+
+        run: |
+          pytest
