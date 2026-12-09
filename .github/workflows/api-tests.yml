@@ -19,3 +19,6 @@ jobs:
 
         run: |
           pytest
+      - name: Run Tests
+        run: |
+          pytest -n auto --html=reports/report.html --self-contained-html
